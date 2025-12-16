@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #1e1e2f;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background: #11111e;
+  padding: 20px 0;
+  border-bottom: 2px solid #6c5ce7;
+  flex-shrink: 0;
+
+  .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #6c5ce7;
+    text-decoration: none;
+    transition: 0.3s;
+
+    &:hover {
+      color: #5a4cc7;
+    }
+  }
+
+  .nav {
+    display: flex;
+    gap: 25px;
+
+    a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+
+      &:hover {
+        color: #6c5ce7;
+      }
+    }
+  }
+
+  .icons {
+    display: flex;
+    gap: 20px;
+
+    .icon-link {
+      color: #fff;
+      font-size: 22px;
+      transition: 0.3s;
+      position: relative;
+      text-decoration: none;
+
+      &:hover {
+        color: #6c5ce7;
+      }
+
+      .cart-count {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        background-color: #e74c3c;
+        color: white;
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url("https://www.redeweb.com/wp-content/uploads/2023/10/electronica-digital-scaled.jpg")
+    center/cover no-repeat;
+
+  .hero-content {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px 60px;
+    border-radius: 14px;
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .cta-btn {
+      background: #6c5ce7;
+      padding: 14px 28px;
+      border: none;
+      color: white;
+      font-size: 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s;
+
+      &:hover {
+        background: #5a4cc7;
+      }
+    }
+  }
+}
+
+.footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #11111e;
+  border-top: 2px solid #6c5ce7;
+  flex-shrink: 0;
+}

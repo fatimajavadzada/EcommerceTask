@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electronic Store</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/basket.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="home.html" class="logo">Electronic Hub</a>
+
+        <nav class="nav">
+          <a href="home.html">Home</a>
+          <a href="shop.html">Shop</a>
+        </nav>
+
+        <div class="icons">
+          <a href="wishlist.html" class="icon-link">
+            <i class="fa-regular fa-heart"></i>
+            <span class="icon-label">Wishlist</span>
+          </a>
+
+          <a href="basket.html" class="icon-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="basketCount" class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <section class="basket">
+      <div id="basket" class="container basket-wrapper"></div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <p>© 2025 Electronic Hub. All Rights Reserved.</p>
+        <div class="footer-links">
+          <span>Privacy Policy</span> |
+          <span>Terms of Service</span>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/scripts/basket.js"></script>
+  </body>
+</html>
